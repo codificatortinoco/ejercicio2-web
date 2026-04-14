@@ -1,0 +1,46 @@
+{
+  "peliculas": [
+    {
+      "id": 1,
+      "titulo": "Inception",
+      "director": "Christopher Nolan",
+      "anio": 2010,
+      "genero": "Ciencia ficción"
+    },
+    {
+      "id": 2,
+      "titulo": "The Godfather",
+      "director": "Francis Ford Coppola",
+      "anio": 1972,
+      "genero": "Crimen"
+    },
+    {
+      "id": 3,
+      "titulo": "Parasite",
+      "director": "Bong Joon-ho",
+      "anio": 2019,
+      "genero": "Drama / Thriller"
+    },
+    {
+      "id": 4,
+      "titulo": "Spirited Away",
+      "director": "Hayao Miyazaki",
+      "anio": 2001,
+      "genero": "Animación / Fantasía"
+    },
+    {
+      "id": 5,
+      "titulo": "The Dark Knight",
+      "director": "Christopher Nolan",
+      "anio": 2008,
+      "genero": "Acción / Superhéroes"
+    },
+    {
+      "id": 6,
+      "titulo": "Interstellar",
+      "director": "Christopher Nolan",
+      "anio": 2014,
+      "genero": "Ciencia ficción / Drama"
+    }
+  ]
+}
